@@ -2,7 +2,13 @@
 
 **Supply Chain Operations Analyst @ AJIO (Reliance Retail) | TechOps · SQL · Python · Automation | Linux · AWS · Docker · Kubernetes · Terraform**
 
-I work where operations meets technology. At AJIO I coordinate with 3PL partners and manage daily order workflows, using data, scripting and automation to keep fulfilment running smoothly. My background in IT consulting and infrastructure means I approach operations the way a TechOps engineer would: automate the repetitive work, monitor what matters and make processes reliable.
+I'm someone who enjoys figuring out how things work, why they don't, and what can be done to make them better.
+
+My experience spans e-commerce operations at AJIO, logistics coordination and IT consulting. I work with operational processes, people and technology, often looking for ways to solve problems, connect the dots and make things work more efficiently.
+
+Whether it's understanding an operational bottleneck, troubleshooting a technical issue or exploring ways to automate a repetitive task, I naturally gravitate towards finding practical solutions.
+
+I believe good problem-solving starts with understanding the bigger picture, questioning the existing approach and finding a smarter way forward.
 
 ---
 
